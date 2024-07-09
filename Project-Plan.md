@@ -42,4 +42,4 @@ where
 * $A$ is the reference area, and
 * $c_{\rm d}$ is the drag coefficient – a dimensionless coefficient related to the object's geometry and taking into account both skin friction and form drag. If the fluid is a liquid, $c_{\rm d}$ depends on the Reynolds number; if the fluid is a gas, $c_{\rm d}$ depends on both the Reynolds number and the Mach number.
 
-The trajectory of a note ought to be a parabola in the absence of drag, so we can attribute deviations from a parabola to the drag force. We can calculate ( observe ) the velocity, and $\rho$ is a constant, so from experimental data we can infer the value of $u A c_{\rm d}$.
+The trajectory of a note ought to be a parabola in the absence of drag, so we can attribute deviations from a parabola to the drag force. We can calculate ( observe ) the velocity, and $\rho$ is a constant, so from experimental data we can infer the value of $u^2 c_{\rm d} A$.
