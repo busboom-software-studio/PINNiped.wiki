@@ -1,4 +1,4 @@
-# Predicting Trajectories Physics Informed Neural Networks
+# Predicting Trajectories with Physics Informed Neural Networks
 
 This project will explore using Neural Networks to solve systems of ordinary and partial differential equations, with a specific focus on those that represent physical systems. The main goal of the project will be to accurately model balistics with a complex projectile, specifically the [note](https://www.andymark.com/products/frc-2024-am-4999) used in the 2024 FIRST Robotics game, CRESCENDO.
 
@@ -24,7 +24,7 @@ The important consideration for this project is that the "note" is not a ball, s
 
 ![](https://busboom-software-studio.github.io/PINNiped/img/trajectory.png)
 
-Additionally, we don't know what the drag coefficients are for the note even if its effective area was not changing. Specifically, there is an unknown drag force function that is parameterized by:
+Additionally, we don't know what the drag coefficient is for the note even if its effective area was not changing. Specifically, there is an unknown drag force function that is parameterized by:
 
 * The orientation of the note relative to the velocity vector
 * The magnitude of the velocity
@@ -42,4 +42,5 @@ where
 * $A$ is the reference area, and
 * $c_{\rm d}$ is the drag coefficient – a dimensionless coefficient related to the object's geometry and taking into account both skin friction and form drag. If the fluid is a liquid, $c_{\rm d}$ depends on the Reynolds number; if the fluid is a gas, $c_{\rm d}$ depends on both the Reynolds number and the Mach number.
 
-The trajectory of a note ought to be a parabola in the absence of drag, so we can attribute deviations from a parabola to the drag force. We can calculate ( observe ) the velocity, and $\rho$ is a constant, so from experimental data we can infer the value of $u^2 c_{\rm d} A$.
+The trajectory of a note ought to be a parabola in the absence of drag, so we can attribute deviations from a parabola to the drag force. We can calculate ( observe ) the velocity, and $\rho$ is a constant, so from experimental data we can infer the value of $u^2 c_{\rm d} A$, parameterized but the angle between the velocity vector and the major axis of the note. 
+
