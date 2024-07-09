@@ -44,3 +44,29 @@ where
 
 The trajectory of a note ought to be a parabola in the absence of drag, so we can attribute deviations from a parabola to the drag force. We can calculate ( observe ) the velocity, and $\rho$ is a constant, so from experimental data we can infer the value of $u^2 c_{\rm d} A$, parameterized but the angle between the velocity vector and the major axis of the note. 
 
+For ballistic trajectories, it may be simplest to fit to the function using [traditional curve fitting techniques](https://education.molssi.org/python-data-analysis/03-data-fitting/index.html), but we will also try using a PINN to compare the results. 
+
+
+# Project Phases
+
+The final workflow for developing the trajectory model will be:
+
+* Collect trajectory data by videoing notes being launched
+* Extract trajectory data from the videos using machine vision
+* Train a model using the trajectory data
+* Use the model to predict trajectories from initial conditions. 
+
+
+Because the real trajectory data will be time consuming to collect, we should develop synthetic videos or trajectories to develop our programs. Developing these videos will involve:
+
+* Creating synthetic trajectory data using the ballistic and drag equations. 
+* Animating the data using realistic projectiles and backgrounds. 
+* Converting the animations to videos. 
+
+Some of the programs will will write are: 
+
+* Extract trajectory data from a video
+* Fit a collection of trajectories to the equations and estimate parameters
+* Synthesize a trajectory and save the data
+* Create an animation from a trajectory. 
+
